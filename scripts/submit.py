@@ -64,6 +64,8 @@ if not version_id or version_state == 'READY_FOR_DISTRIBUTION':
 api('PATCH', f'/appStoreVersions/{version_id}/relationships/build',
     json={'data': {'type': 'builds', 'id': build_id}})
 print('Build assigned to version')
+print('TestFlight ready. Skipping review submission for manual testing.')
+sys.exit(0)
 
 submission_id = None
 for attempt in range(5):
