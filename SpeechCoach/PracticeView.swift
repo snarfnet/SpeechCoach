@@ -122,7 +122,7 @@ struct PracticeView: View {
                     .padding(.bottom, 16)
             }
         }
-        .onChange(of: analyzer.permissionDenied) { _, denied in
+        .onChange(of: analyzer.permissionDenied) { denied in
             if denied { showPermissionAlert = true }
         }
         .alert(String(localized: "Permission Required"), isPresented: $showPermissionAlert) {
