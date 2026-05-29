@@ -1,0 +1,31 @@
+name: SpeechCoach
+options:
+  bundleIdPrefix: com.tokyonasu
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.tokyonasu.speechcoach
+    MARKETING_VERSION: 1.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: 5.9
+    DEVELOPMENT_TEAM: 83VGKGSQUH
+    CODE_SIGN_STYLE: Automatic
+targets:
+  SpeechCoach:
+    type: application
+    platform: iOS
+    sources:
+      - SpeechCoach
+    info:
+      path: SpeechCoach/Info.plist
+      properties:
+        CFBundleDisplayName: SpeechCoach
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSMicrophoneUsageDescription: "Speech analysis requires microphone access to record and analyze your voice."
+        NSSpeechRecognitionUsageDescription: "Speech recognition is used to transcribe your speech, detect filler words, and measure speaking pace."
+        UIUserInterfaceStyle: Dark

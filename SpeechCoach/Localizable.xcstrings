@@ -1,0 +1,258 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Practice" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "練習" } }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "履歴" } }
+      }
+    },
+    "Tap to start" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タップして開始" } }
+      }
+    },
+    "Tap to stop" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タップして停止" } }
+      }
+    },
+    "Listening..." : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "聞き取り中…" } }
+      }
+    },
+    "Tap the button to start" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ボタンを押してスタート" } }
+      }
+    },
+    "WPM" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "WPM" } }
+      }
+    },
+    "Volume" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "音量" } }
+      }
+    },
+    "Silence" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "無音率" } }
+      }
+    },
+    "Fillers" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フィラー" } }
+      }
+    },
+    "Too slow" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "遅すぎる" } }
+      }
+    },
+    "Slightly slow" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "やや遅い" } }
+      }
+    },
+    "Good pace" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ちょうどいい" } }
+      }
+    },
+    "Slightly fast" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "やや速い" } }
+      }
+    },
+    "Too fast" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "速すぎる" } }
+      }
+    },
+    "Too quiet" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "小さすぎる" } }
+      }
+    },
+    "A bit quiet" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "やや小さい" } }
+      }
+    },
+    "Good volume" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ちょうどいい" } }
+      }
+    },
+    "Too loud" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大きすぎる" } }
+      }
+    },
+    "Few pauses" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "間が少ない" } }
+      }
+    },
+    "Natural" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "自然なリズム" } }
+      }
+    },
+    "Too many pauses" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "間が多すぎる" } }
+      }
+    },
+    "Excellent" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "素晴らしい" } }
+      }
+    },
+    "A few" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "少しある" } }
+      }
+    },
+    "Reduce fillers" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "減らそう" } }
+      }
+    },
+    "Permission Required" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "権限が必要です" } }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定を開く" } }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } }
+      }
+    },
+    "Microphone and Speech Recognition access are required." : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "マイクと音声認識の権限が必要です。設定アプリから許可してください。" } }
+      }
+    },
+    "Score Breakdown" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スコア内訳" } }
+      }
+    },
+    "Pace" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "話速" } }
+      }
+    },
+    "Clarity" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "明瞭度" } }
+      }
+    },
+    "Fluency" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "流暢さ" } }
+      }
+    },
+    "Expression" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "表現力" } }
+      }
+    },
+    "Filler Words" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フィラーワード" } }
+      }
+    },
+    "Improvement Tips" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "改善ポイント" } }
+      }
+    },
+    "Transcript" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "文字起こし" } }
+      }
+    },
+    "Duration" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "時間" } }
+      }
+    },
+    "Words" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "単語数" } }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存" } }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } }
+      }
+    },
+    "No sessions yet" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "まだ練習記録がありません" } }
+      }
+    },
+    "tip.pace.slow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your pace is too slow. Try speaking a bit faster to keep listeners engaged." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "話すペースが遅い。テンポを上げて聞き手の集中を維持しましょう。" } }
+      }
+    },
+    "tip.pace.fast" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your pace is too fast. Slow down so listeners can follow comfortably." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "話すペースが速すぎます。聞き手が理解できる速さに落ち着きましょう。" } }
+      }
+    },
+    "tip.filler" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Too many filler words detected. Try pausing silently instead of saying \"um\" or \"uh\"." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「えーと」「あの」などのフィラーが多い。意識して使わないようにしましょう。" } }
+      }
+    },
+    "tip.volume" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Adjust your volume. Speak clearly and project your voice to the back of the room." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "声の大きさが最適でない。聞き手に届くよう声量を調整しましょう。" } }
+      }
+    },
+    "tip.pause" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Work on your pausing rhythm. A brief pause at key moments helps your message land." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "間（ポーズ）のバランスを整えましょう。要所で一呼吸おくと聞き手に伝わりやすくなります。" } }
+      }
+    },
+    "tip.expression" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your delivery sounds monotone. Vary your pitch and stress key words to sound more dynamic." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "声の抑揚が少ない。感情を込めて大切なポイントを強調しましょう。" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
